@@ -10,7 +10,7 @@
 
 最新地址一点击此处 => http://www.dthzx.com
 
-最新地址二点击此处 => http://www.2wlf.com/
+最新地址二点击此处 => http://ydzjw.com
 
 免费vip影视电影 => http://www.chinap2.com/
 
